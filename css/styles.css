@@ -1076,6 +1076,7 @@ ol {
 .price-box {
   display: flex;
   align-items: baseline;
+  flex-wrap: wrap;
   gap: 8px;
 }
 
@@ -2179,6 +2180,11 @@ ol {
   .product-card {
     flex: 0 0 calc(50% - 12px);
     max-width: calc(50% - 12px);
+  }
+
+  .product-actions-overlay {
+    opacity: 1;
+    transform: translateY(0);
   }
 
   .catalog-controls {
