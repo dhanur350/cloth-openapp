@@ -997,6 +997,8 @@ ol {
 
 /* Product Info Container (Flex Column) */
 .product-info {
+  position: relative;
+  background-color: var(--card-bg);
   padding: 18px 16px;
   display: flex;
   flex-direction: column;
